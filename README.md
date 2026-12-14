@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**argjade/argjade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![banner](banner.webp)
 
-Here are some ideas to get you started:
+# 望月边 · argjade
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+前端学习中 · Vue 3 / JavaScript / Python / MySQL
+
+[作品集](https://study-byc.pages.dev/) · [aurora-web](https://github.com/argjade/aurora-web)
+
+<img src="https://github-readme-stats.vercel.app/api?username=argjade&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=argjade&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+## 在做的事
+
+- 个人作品集：鬼灭之刃主题站、深夜面馆收银台、羽毛球馆预定、无人机调度台
+- fish：轻小说书架与追更管理，Vue 3 + FastAPI + MySQL 全栈练习
+- aurora-web：网页特效收藏
+
+## 工具
+
+JavaScript (ES6+) · Vue 3 · Pinia · HTML5 / CSS3 · Python · MySQL
